@@ -1,0 +1,25 @@
+0 verbose cli /data/data/com.termux/files/usr/bin/node /data/data/com.termux/files/usr/bin/npm
+1 info using npm@11.5.1
+2 info using node@v24.6.0
+3 silly config load:file:/data/data/com.termux/files/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/data/data/com.termux/files/home/.npmrc
+5 silly config load:file:/data/data/com.termux/files/usr/etc/npmrc
+6 verbose title npm explain eas-cli
+7 verbose argv "explain" "eas-cli" "--json"
+8 verbose logfile logs-max:10 dir:/data/data/com.termux/files/home/.npm/_logs/2025-09-19T14_03_23_556Z-
+9 verbose logfile /data/data/com.termux/files/home/.npm/_logs/2025-09-19T14_03_23_556Z-debug-0.log
+10 silly logfile start cleaning logs, removing 1 files
+11 silly packumentCache heap:1174405120 maxSize:293601280 maxEntrySize:146800640
+12 silly logfile done cleaning log files
+13 verbose stack Error: No dependencies found matching eas-cli
+13 verbose stack     at Explain.exec (/data/data/com.termux/files/usr/lib/node_modules/npm/lib/commands/explain.js:58:13)
+13 verbose stack     at async Npm.exec (/data/data/com.termux/files/usr/lib/node_modules/npm/lib/npm.js:208:9)
+13 verbose stack     at async module.exports (/data/data/com.termux/files/usr/lib/node_modules/npm/lib/cli/entry.js:60:5)
+14 error No dependencies found matching eas-cli
+15 verbose cwd /data/data/com.termux/files/home
+16 verbose os Linux 5.15.167-android13-8-g6204cd569963
+17 verbose node v24.6.0
+18 verbose npm  v11.5.1
+19 verbose exit 1
+20 verbose code 1
+21 error A complete log of this run can be found in: /data/data/com.termux/files/home/.npm/_logs/2025-09-19T14_03_23_556Z-debug-0.log
